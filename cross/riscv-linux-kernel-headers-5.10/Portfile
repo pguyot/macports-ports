@@ -3,7 +3,7 @@
 PortSystem          1.0
 
 name                riscv-linux-kernel-headers-5.10
-version             5.10.272
+version             5.10.276
 categories          cross devel
 license             GPL-2
 maintainers         {pguyot @pguyot} openmaintainer
@@ -21,9 +21,9 @@ master_sites        https://cdn.kernel.org/pub/linux/kernel/v5.x/
 distname            linux-${version}
 use_xz              yes
 
-checksums           rmd160  6e83e9df4a3e789e7185b8341e0553f0535b991a \
-                    sha256  e7e6e7db0fc009fa223ed10bb37be059042c463593f35f50b5c5cc4a70351614 \
-                    size    120977688
+checksums           rmd160  413e67b57901a7661652b88cd0fc2324853c68f5 \
+                    sha256  88e0af5eeeec234f53cb45f61fa61e2592f8224be8cdf919ec8cc6b53068e10a \
+                    size    121193328
 
 depends_build       port:gmake \
                     port:gsed
