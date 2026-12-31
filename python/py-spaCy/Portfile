@@ -5,15 +5,15 @@ PortGroup           github                      1.0
 PortGroup           python                      1.0
 
 # no sdist on PyPI for this version, fetch from GitHub releases
-github.setup        explosion spaCy 3.8.16 release-v
+github.setup        explosion spaCy 3.8.21 release-v
 distname            spacy-${version}
 
 name                py-spaCy
 revision            0
 
-checksums           rmd160  2296fae64fd1a46e394b9fdf74c145589c8b5f77 \
-                    sha256  a3d19da23637cc396b42d22fc33852680f675d8ddcb847d3e2a0d094712d1794 \
-                    size    1330989
+checksums           rmd160  760f7e9dd0a97b238eb06bc360f5779c5e75f109 \
+                    sha256  58713ae0d552095a66eb138a7083817d46c400c9cfdced422f09628f370ee237 \
+                    size    1332824
 
 supported_archs     arm64 x86_64
 
