@@ -4,24 +4,22 @@ PortSystem          1.0
 PortGroup           ocaml 1.1
 PortGroup           github 1.0
 
-github.setup        ocaml-ppx ppx_import 1.12.0 v
+github.setup        ocaml-ppx ppx_import 1.13.0 v
 name                ocaml-ppx_import
-revision            2
+revision            0
 categories          ocaml devel
 maintainers         {pguyot @pguyot} openmaintainer
 license             MIT
 
 github.tarball_from releases
-use_bzip2           yes
 distname            ppx_import-${version}
-extract.suffix      .tbz
 
 description         A syntax extension for importing declarations from interface files
 long_description    ${description}
 
-checksums           rmd160  f219b080dccbadb36ceb9d01a411a1691f2eddce \
-                    sha256  d6fa581c5974ac4746de113ee810a95a67cbbdd2efa04c7e271ab40c5ad17497 \
-                    size    13263
+checksums           rmd160  cc8a37c1add9b385810661d8cea8087feca62d7e \
+                    sha256  41071b57984086c12486f3856dd15296ee642758e0db9f04064e4abe8cc53b69 \
+                    size    14574
 
 depends_lib-append  port:ocaml-ppxlib
 
