@@ -4,7 +4,7 @@ PortSystem          1.0
 PortGroup           python 1.0
 
 name                py-safehttpx
-version             0.1.7
+version             0.1.9
 revision            0
 
 categories-append   net
@@ -20,9 +20,9 @@ long_description    safehttpx provides a safe HTTP client that prevents \
 
 homepage            https://github.com/gradio-app/safehttpx
 
-checksums           rmd160  e42d5fa028730e257ebcb20bfca9e4f8ef56fea8 \
-                    sha256  db201c0978c41eddb8bb480f3eee59dd67304fdd91646035e9d9a720049a9d23 \
-                    size    10385
+checksums           rmd160  a93d9ecdbf3bc1d2b9e5b07a88829a76c51e362d \
+                    sha256  9edb1c4abdcf7ca98ee422f16431713dbcd04ccefcc6a0fd9c42c2d85b47193f \
+                    size    22703
 
 python.versions     313 314
 
